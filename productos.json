@@ -1,0 +1,375 @@
+[{
+    "id": 1  ,
+    "name": "Coca Cola 2.5L.",
+    "description":"Coca Cola ret. 2.5L",
+    "price" : 3000,
+    "image": "/images/coca2.5.jpg",
+    "category": "gaseosas"
+
+
+},
+
+{
+    "id": 2 ,
+    "name": "Coca Cola 2L.",
+    "description":"Coca Cola ret. 2L.",
+    "price" : 2600,
+    "image": "/images/coca2.jpg",
+    "category": "gaseosas"
+
+
+
+},
+
+{
+    "id":  3,
+    "name": "Coca Cola 1.25L.",
+    "description":"Coca Cola ret. 2.25L",
+    "price" : 2200,
+    "image": "/images/cocavidrio.jpg",
+    "category": "gaseosas"
+
+},
+{
+    "id": 4 ,
+    "name": "Coca Cola 2.5L.",
+    "description":"Coca Cola pet. 2.5L",
+    "price" : 4000,
+    "image": "/images/cocades2.5.webp",
+    "category": "gaseosas"
+
+},
+{
+    "id":  5,
+    "name": "Coca Cola 1.5L.",
+    "description":"Coca Cola pet. 1.5L",
+    "price" : 2600,
+    "image": "/images/cocades1.jpg",
+    "category": "gaseosas"
+
+},
+{
+    "id":  6,
+    "name": "Coca Cola 1L.",
+    "description":"Coca Cola pet. 1L",
+    "price" : 2200,
+    "image": "/images/cocades1.jpg",
+    "category": "gaseosas"
+
+},
+{
+    "id":  7,
+    "name": "Coca Cola 500ml.",
+    "description":"Coca Cola pet. 500ml.",
+    "price" : 1300,
+    "image": "/images/coca500.png",
+    "category": "gaseosas"
+
+},
+{
+    "id":  8,
+    "name": "Doble Cola 3L",
+    "description":"Doble Cola sab. Cola 3L",
+    "price" : 2000,
+    "image": "/images/doble.jpeg",
+    "category": "gaseosas"
+
+},
+{
+    "id":  9,
+    "name": "Manaos 3L",
+    "description":"Manaos  sab: varios 3L",
+    "price" : 1900,
+    "image": "/images/manaos.jpeg",
+    "category": "gaseosas"
+
+},
+{
+    "id":  10,
+    "name": "Pritty 3L",
+    "description":"Pritty sab. original 3L",
+    "price" : 2700,
+    "image": "/images/pritty.jpeg",
+    "category": "gaseosas"
+
+},
+{
+    "id": 11 ,
+    "name": "Fideos Verizzia",
+    "description":"Fideos tallarines Verizzia 500gr.",
+    "price" : 1000,
+    "image": "/images/fideveri.webp",
+    "category": "gaseosas"
+
+},
+{
+    "id": 12 ,
+    "name": "Fideos Villa Allende",
+    "description":"Fideos cinta sab.varios ",
+    "price" : 1800,
+    "image": "/images/fideovilla.jpeg",
+    "category": "almacen"
+
+},
+{
+    "id": 13 ,
+    "name": "Fideos Matarrazzo",
+    "description":"Fideos moño 500gr.",
+    "price" : 3000,
+    "image": "/images/matamoño.webp",
+    "category": "almacen"
+
+},
+{
+    "id": 14 ,
+    "name": "Puré de tomate La Huerta",
+    "description":"Puré de tomate 500ml",
+    "price" : 1000,
+    "image": "/images/pure.jpeg",
+    "category": "almacen"
+
+},
+{
+    "id": 15 ,
+    "name": "Tomate el lata Arcor",
+    "description":"Tomate en lata 400gr.",
+    "price" : 2500,
+    "image": "/images/tomatelata.jpeg",
+    "category": "almacen"
+
+},
+{
+    "id":16  ,
+    "name": "Arroz Dos Hermanos",
+    "description":"Arroz de 500gr",
+    "price" : 1500,
+    "image": "/images/arroz.webp",
+    "category": "almacen"
+
+},
+{
+    "id":17  ,
+    "name": "Arroz Dos Hermanos",
+    "description":"Arroz de 1kg",
+    "price" : 2800,
+    "image": "/images/arroz.webp",
+    "category": "almacen"
+
+},
+{
+    "id":  18,
+    "name": "Polenta Verrizzia",
+    "description":"Polenta  instantanea de 500gr.",
+    "price" : 1500,
+    "image": "/images/polenta.jpeg",
+    "category": "almacen"
+
+},
+{
+    "id":19  ,
+    "name": "Leche Ilolay",
+    "description":"Leche entera larga vida",
+    "price" : 1800,
+    "image": "/images/lecheilo.jpg",
+    "category": "lacteos"
+
+},
+{
+    "id":20  ,
+    "name": "Manteca ",
+    "description":"Manteca 200gr",
+    "price" : 1500,
+    "image": "/images/mantechi.jpeg",
+    "category": "lacteos"
+
+},
+{
+    "id":21  ,
+    "name": "Manteca",
+    "description":"Manteca 500gr",
+    "price" : 4900,
+    "image": "/images/mantegra.jpeg",
+    "category": "lacteos"
+
+},
+{
+    "id":  22,
+    "name": "Crema de leche Ilolay",
+    "description":" Crema de leche de 200ml",
+    "price" : 2000,
+    "image": "/images/Cremailo.webp",
+    "category": "lacteos"
+
+},
+{
+    "id":  23,
+    "name": "Cremoso Don Santiago",
+    "description":"Cremoso Don Santiago el mejor.",
+    "price" : 9000,
+    "image": "/images/cremoso.jpeg",
+    "category": "lacteos"
+
+},
+{
+    "id": 24 ,
+    "name": "Dulce de leche Ilolay",
+    "description":"Dulce de leche de 250ml",
+    "price" : 2000,
+    "image": "/images/dulce.png",
+    "category": "lacteos"
+
+},
+{
+    "id":  25,
+    "name": "Ravioles La Italiana",
+    "description":"Ravioles de 500gr.",
+    "price" : 1800,
+    "image": "/images/raviol500.jpeg",
+    "category": "pastas"
+
+},
+{
+    "id": 26 ,
+    "name": "Ravioles La Italiana ",
+    "description":"Ravioles de 1kg.",
+    "price" : 2500,
+    "image": "/images/ravioles-1k.png",
+    "category": "pastas"
+
+},
+{
+    "id": 27 ,
+    "name": "Tallarines La Italiana",
+    "description":"Tallarines fresco 500gr.",
+    "price" : 2000,
+    "image": "/images/tallarines.png",
+    "category": "pastas"
+
+},
+{
+    "id": 28 ,
+    "name": "Ñoquis La Italiana",
+    "description":"Ñoquis de 500gr.",
+    "price" : 1500,
+    "image": "/images/ñoquis.png",
+    "category": "pastas"
+
+},
+{
+    "id":  29,
+    "name": "Talco Rexona",
+    "description":"Talco de 210ml",
+    "price" : 2500,
+    "image": "/images/talco-rexona.jpg",
+    "category": "limpieza"
+
+},
+{
+    "id": 30 ,
+    "name": "Lavandina Ayudín ",
+    "description":"Ayudín por 1L.",
+    "price" : 1500,
+    "image": "/images/ayudin.jpeg",
+    "category": "limpieza"
+
+},
+{
+    "id":  31,
+    "name": "Perfumina Poet",
+    "description":"Pefumina 900ml",
+    "price" : 1800,
+    "image": "/images/perfupoet.jpeg",
+    "category": "limpieza"
+
+},
+{
+    "id": 32 ,
+    "name": "Jabón Luz",
+    "description":"Jabón tocador Luz",
+    "price" : 1300,
+    "image": "/images/lux.jpeg",
+    "category": "limpieza"
+
+},
+{
+    "id": 33 ,
+    "name": "Jabón Ala",
+    "description":"Jabón blanco Ala",
+    "price" : 1000,
+    "image": "/images/blancoala.jpeg",
+    "category": "limpieza"
+
+},
+{
+    "id":34  ,
+    "name": "Papel highiénico Mi Hogar",
+    "description":"Papel x 4 unid.",
+    "price" : 2800,
+    "image": "/images/papel.jpeg",
+    "category": "limpieza"
+
+},
+{
+    "id":35  ,
+    "name": "Jabón Ala",
+    "description":"Jabón en polvo Ala 800gr.",
+    "price" : 2500,
+    "image": "/images/ala800.jpg",
+    "category": "limpieza"
+
+},
+{
+    "id":  36,
+    "name": "Odorono Rexona",
+    "description":"Desororante Odorono ",
+    "price" : 2000,
+    "image": "/images/odorono.jpeg",
+    "category": "limpieza"
+
+},
+{
+    "id":  37,
+    "name": "Shampoo Sedal",
+    "description":"Shampoo Sedal 250ml",
+    "price" : 2500,
+    "image": "/images/shasedal.jpeg",
+    "category": "limpieza"
+
+},
+{
+    "id":  38,
+    "name": "Acondicionador Sedal",
+    "description":"Acond. Sedal 250ml.",
+    "price" : 2500,
+    "image": "/images/aconsedal.jpeg",
+    "category": "limpieza"
+
+},
+{
+    "id": 39,
+    "name": "Cif en crema",
+    "description":"Cif en crema 500ml",
+    "price" : 8000,
+    "image": "/images/cif.jpeg",
+    "category": "limpieza"
+
+},
+{
+    "id": 40,
+    "name": "Desodorante Poet",
+    "description":"Desororante de ambiente Poet ",
+    "price" : 3500,
+    "image": "/images/despoet.jpeg",
+    "category": "limpieza"
+
+},
+{
+    "id": 41 ,
+    "name": "Espirales Raid",
+    "description":"Espirales Raid 4unid.",
+    "price" : 1300,
+    "image": "/images/espira.jpg",
+    "category": "limpieza"
+
+}
+]
